@@ -7,6 +7,7 @@
     android:orientation="vertical"
     android:padding="16dp">
 
+
     <!--    หน้าจอแสดงผล-->
     <TextView
         android:id="@+id/txtDisplay"
@@ -34,7 +35,7 @@
             android:orientation="horizontal">
 
             <Button
-                android:id="@+id/btnACl"
+                android:id="@+id/btnAC"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -46,7 +47,7 @@
                 />
 
             <Button
-                android:id="@+id/btnDel"
+                android:id="@+id/btnDeL2"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -56,7 +57,7 @@
                 android:backgroundTint="#FF00FF"
                 android:textColor="#00FFFF"/>
             <Button
-                android:id="@+id/bthMod"
+                android:id="@+id/bthMod2"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -67,7 +68,7 @@
                 android:textColor="#228B22"/>
 
             <Button
-                android:id="@+id/bthDiv"
+                android:id="@+id/bthDiv2"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -98,7 +99,7 @@
             android:orientation="horizontal">
 
             <Button
-                android:id="@+id/btnACl"
+                android:id="@+id/btnACl1"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -109,7 +110,7 @@
                 android:textColor="#00FF00"/>
 
             <Button
-                android:id="@+id/btnDel"
+                android:id="@+id/btnDel1"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -119,7 +120,7 @@
                 android:backgroundTint="#CCFF00"
                 android:textColor="#6600FF"/>
             <Button
-                android:id="@+id/bthMod"
+                android:id="@+id/bthMod1"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -130,7 +131,7 @@
                 android:textColor="#33FF00"/>
 
             <Button
-                android:id="@+id/bthDiv"
+                android:id="@+id/bthDiv1"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -161,7 +162,7 @@
             android:orientation="horizontal">
 
             <Button
-                android:id="@+id/btnACl"
+                android:id="@+id/btnACl3"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -172,7 +173,7 @@
                 android:textColor="#FF0066"/>
 
             <Button
-                android:id="@+id/btnDel"
+                android:id="@+id/btnDel3"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -182,7 +183,7 @@
                 android:backgroundTint="#00FF66	"
                 android:textColor="#FF0000"/>
             <Button
-                android:id="@+id/bthMod"
+                android:id="@+id/bthMod3"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -193,7 +194,7 @@
                 android:textColor="#FFFF00"/>
 
             <Button
-                android:id="@+id/bthDiv"
+                android:id="@+id/bthDiv3"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -224,7 +225,7 @@
             android:orientation="horizontal">
 
             <Button
-                android:id="@+id/btnACl"
+                android:id="@+id/btnACl4"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -235,7 +236,7 @@
                 android:textColor="#CC00CC"/>
 
             <Button
-                android:id="@+id/btnDel"
+                android:id="@+id/btnDel4"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -245,7 +246,7 @@
                 android:backgroundTint="#CC66FF"
                 android:textColor="#00FF66"/>
             <Button
-                android:id="@+id/bthMod"
+                android:id="@+id/bthMod4"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -256,7 +257,7 @@
                 android:textColor="#0000FF"/>
 
             <Button
-                android:id="@+id/bthDiv"
+                android:id="@+id/bthDiv4"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
