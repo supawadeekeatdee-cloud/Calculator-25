@@ -16,7 +16,7 @@
         android:background="#7CFC00"
         android:gravity="end"
         android:padding="16dp"
-        android:text="0"
+        android:text="The Tuy...."
         android:textColor="@color/black"
         android:textSize="36dp" />
 <!--    แถวที่ 1 -->
